@@ -1,0 +1,6 @@
+input_data:
+  t1w: t1.nii.gz
+  dwi0: dwi_0_to_t1.nii.gz
+  dwi1: dwi_1_to_t1.nii.gz
+  dwi2: dwi_2_to_t1.nii.gz
+  #t2w: t2.nii.gz
