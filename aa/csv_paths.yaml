@@ -1,3 +1,0 @@
-train_data: /home/user/data/coreg_datasets/coreg-csvs/train_dataset.csv
-val_data: /home/user/data/coreg_datasets/coreg-csvs/val_dataset.csv
-test_data: /home/user/data/coreg_datasets/coreg-csvs/test_dataset.csv
